@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your IT Consulting</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; color: #333; }
+    header { background: #005a9e; color: white; padding: 20px 40px; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .hero { padding: 60px 40px; background: white; text-align: center; }
+    .hero h1 { font-size: 2.5em; margin-bottom: 20px; }
+    .hero p { font-size: 1.2em; }
+    .services, .about, .contact { padding: 40px; background: #ffffff; margin: 20px; border-radius: 8px; }
+    footer { background: #333; color: white; text-align: center; padding: 20px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Your IT Partner in Advanced Solutions</h1>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Expert 3rd Level IT Support & Infrastructure Solutions</h1>
+  <p>Specializing in Hyper-V, VMware, Azure, and Intune Software Packaging for Modern Enterprises</p>
+</section>
+
+<section id="services" class="services">
+  <h2>Our Services</h2>
+  <ul>
+    <li><strong>3rd Level IT Support</strong> – Deep-dive problem solving for complex IT issues</li>
+    <li><strong>Virtualization</strong> – Hyper-V & VMware design, deployment, and optimization</li>
+    <li><strong>Microsoft Azure</strong> – Migration, architecture, cost optimization</li>
+    <li><strong>Endpoint Management</strong> – Intune app packaging, compliance, and policy design</li>
+  </ul>
+</section>
+
+<section id="about" class="about">
+  <h2>About</h2>
+  <p>I am an experienced IT consultant providing enterprise-grade solutions with a focus on virtualization, cloud, and endpoint management. I help businesses solve advanced infrastructure and support challenges with a hands-on, solution-oriented approach.</p>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:yourname@example.com">yourname@example.com</a></p>
+  <p>LinkedIn: <a href="#">[Your LinkedIn]</a></p>
+</section>
+
+<footer>
+  <p>© 2025 Your Company Name. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
